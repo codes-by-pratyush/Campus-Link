@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Link | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="../assets/css/login.css">
+</head>
+<body>
+  <main class="login-page">
+    <section class="login-card">
+      <a class="back-link" href="../index.html">Back to homepage</a>
+      <div class="login-copy">
+        <span class="eyebrow">Campus Link</span>
+        <h1>Student login</h1>
+        <p>Sign in to access your boards, schedule, tutor messages, and learning dashboard.</p>
+      </div>
+
+      <form class="login-form" id="loginForm">
+        <label>
+          <span>Username</span>
+          <input id="username" type="text" placeholder="Enter username" autocomplete="username">
+        </label>
+        <label>
+          <span>Password</span>
+          <input id="password" type="password" placeholder="Enter password" autocomplete="current-password">
+        </label>
+        <button class="login-button" type="submit">Login</button>
+      </form>
+
+      <p class="helper-text">Student: `test123` / `test1234` | Tutor: `tutor123` / `test1234`</p>
+      <p class="create-text">Create Account coming soon</p>
+    </section>
+  </main>
+
+  <script src="../assets/js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Link | Learn Better from Peers</title>
+  <meta
+    name="description"
+    content="Campus Link is a peer-to-peer learning platform where students learn from students through relatable tutoring, guided sessions, and trusted campus communities."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Campus Link homepage">
+        <span class="brand-mark">CL</span>
+        <span class="brand-copy">
+          <strong>Campus Link</strong>
+          <small>Peer learning reimagined</small>
+        </span>
+      </a>
+
+      <nav class="header-actions" aria-label="Primary actions">
+        <a class="login-link" href="pages/login.html">Login</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="sideMenu"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <div class="menu-backdrop" id="menuBackdrop"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+      <div class="side-menu-header">
+        <p>Navigate</p>
+        <button class="menu-close" id="menuClose" type="button" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="side-menu-links" aria-label="Mobile navigation">
+        <a href="#top">Home</a>
+        <a href="#explore">Explore</a>
+        <a href="#find-tutor">Find Tutor</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="side-menu-cta">
+        <p>Join a student-first learning network built to feel personal, fast, and trustworthy.</p>
+        <a class="ghost-button" href="pages/login.html">Login</a>
+      </div>
+    </aside>
+
+    <main>
+      <section class="hero scene-section" id="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            class="hero-image hero-image-main"
+            data-parallax-speed="0.14"
+            src="https://images.pexels.com/photos/6549858/pexels-photo-6549858.jpeg?auto=compress&cs=tinysrgb&w=1800"
+            alt=""
+          >
+          <div class="hero-orb hero-orb-one" data-parallax-speed="0.05"></div>
+          <div class="hero-orb hero-orb-two" data-parallax-speed="0.08"></div>
+          <div class="hero-image-card glass-panel" data-parallax-speed="0.1">
+            <img
+              class="hero-image hero-image-accent"
+              src="https://images.pexels.com/photos/19036609/pexels-photo-19036609.jpeg?auto=compress&cs=tinysrgb&w=900"
+              alt=""
+            >
+          </div>
+          <div class="hero-overlay hero-overlay-deep" data-parallax-speed="0.06"></div>
+          <div class="hero-overlay hero-overlay-glow" data-parallax-speed="0.09"></div>
+          <div class="scene-noise"></div>
+          <div class="scene-particles" data-parallax-speed="0.16">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="hero-grid" data-parallax-speed="0.1"></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="eyebrow reveal">Smarter peer-to-peer tutoring</div>
+          <h1 class="hero-title reveal">Learn Better from Peers</h1>
+          <p class="hero-text reveal">
+            Students teaching students in a smarter, relatable way with guided help, trusted tutors,
+            and real campus communities behind every session.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="primary-button" href="#find-tutor">Find Tutor</a>
+            <a class="secondary-button" href="#explore">Explore Platform</a>
+          </div>
+          <div class="hero-panels reveal">
+            <div class="floating-chip glass-panel">
+              <span>500+</span>
+              <small>Sessions completed in peer-led study rooms</small>
+            </div>
+            <div class="floating-chip glass-panel">
+              <span>Campus verified</span>
+              <small>Trusted tutors from clubs, societies, and student communities</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="explore-scene scene-section" id="explore">
+        <div class="scene-media" aria-hidden="true">
+          <img
+            class="scene-image scene-image-explore"
+            data-parallax-speed="0.13"
+            src="https://images.pexels.com/photos/18150883/pexels-photo-18150883.jpeg?auto=compress&cs=tinysrgb&w=1800"
+            alt=""
+          >
+          <div class="scene-overlay scene-overlay-explore" data-parallax-speed="0.07"></div>
+          <div class="scene-pattern explore-pattern" data-parallax-speed="0.1"></div>
+          <div class="scene-noise"></div>
+          <div class="scene-particles" data-parallax-speed="0.14">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="explore reveal">
+          <div class="section-heading">
+            <p class="section-tag">Explore Platform</p>
+            <h2>Built to make student learning feel immediate, social, and credible</h2>
+          </div>
+          <div class="explore-grid">
+            <a class="feature-card glass-panel tilt-card" href="pages/problem.html">
+              <div class="feature-icon">!</div>
+              <h3>Problem</h3>
+              <p>Traditional tutoring often feels expensive, slow, and disconnected from how students actually learn.</p>
+            </a>
+            <a class="feature-card glass-panel tilt-card" href="pages/solution.html">
+              <div class="feature-icon">+</div>
+              <h3>Solution</h3>
+              <p>Campus Link pairs learners with peers who explain concepts in a relatable, confidence-building way.</p>
+            </a>
+            <a class="feature-card glass-panel tilt-card" href="pages/working.html">
+              <div class="feature-icon">~</div>
+              <h3>Working</h3>
+              <p>Search by subject and topic, review trusted tutor profiles, then book or request guided help instantly.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="community-scene scene-section">
+        <div class="scene-media" aria-hidden="true">
+          <img
+            class="scene-image scene-image-community"
+            data-parallax-speed="0.12"
+            src="https://images.pexels.com/photos/16474957/pexels-photo-16474957.jpeg?auto=compress&cs=tinysrgb&w=1800"
+            alt=""
+          >
+          <div class="scene-overlay scene-overlay-community" data-parallax-speed="0.06"></div>
+          <div class="scene-pattern community-pattern" data-parallax-speed="0.09"></div>
+          <div class="scene-noise"></div>
+          <div class="scene-particles" data-parallax-speed="0.12">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="community-content">
+          <section class="find-tutor reveal" id="find-tutor">
+            <div class="section-heading narrow">
+              <p class="section-tag">Find Tutor</p>
+              <h2>Start with the subject you need help with right now</h2>
+            </div>
+
+            <div class="search-shell glass-panel">
+              <label class="input-group">
+                <span>Subject</span>
+                <input id="subjectInput" type="text" placeholder="e.g. Calculus, DSA, Organic Chemistry">
+              </label>
+              <label class="input-group">
+                <span>Topic</span>
+                <input id="topicInput" type="text" placeholder="e.g. Limits, Trees, Reaction mechanisms">
+              </label>
+              <button class="primary-button search-button" id="findTutorButton" type="button">Find Tutor</button>
+            </div>
+
+            <div class="login-prompt glass-panel" id="loginPrompt" role="status" aria-live="polite">
+              <strong>Please login to continue</strong>
+              <p>We'll save your search and show the best student tutors for your topic.</p>
+              <a class="ghost-button" href="pages/login.html">Go to Login</a>
+            </div>
+          </section>
+
+          <section class="organizations reveal" id="organizations">
+            <div class="section-heading narrow">
+              <p class="section-tag">Connected Organizations</p>
+              <h2>Trusted by student communities, college cells, and campus clubs</h2>
+            </div>
+            <div class="org-row glass-strip">
+              <span><strong>ISC</strong> IIT Study Circle</span>
+              <span><strong>CSC</strong> CodeSprint Club</span>
+              <span><strong>CCG</strong> Campus Creators Guild</span>
+              <span><strong>NGM</strong> NextGen Mentors</span>
+              <span><strong>WIT</strong> Women in Tech Chapter</span>
+              <span><strong>CLF</strong> Commerce Leaders Forum</span>
+            </div>
+          </section>
+
+          <section class="testimonials reveal" id="testimonials">
+            <div class="section-heading">
+              <p class="section-tag">Testimonials</p>
+              <h2>Students trust peers who understand the pressure, pace, and syllabus</h2>
+            </div>
+            <div class="testimonial-grid">
+              <article class="testimonial-card glass-panel tilt-card">
+                <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"I finally understood recursion after one session because my tutor explained it like a senior who had just cleared the same exam."</p>
+                <strong>Aarav Mehta</strong>
+                <span>CSE, 2nd Year</span>
+              </article>
+              <article class="testimonial-card glass-panel tilt-card">
+                <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"The platform feels like a real product, not a directory. I found help in minutes and felt more confident before my internals."</p>
+                <strong>Sana Joseph</strong>
+                <span>ECE, 1st Year</span>
+              </article>
+              <article class="testimonial-card glass-panel tilt-card">
+                <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"What worked for me was the relatability. My tutor knew exactly where students usually get stuck and how to simplify it."</p>
+                <strong>Karthik Rao</strong>
+                <span>B.Com, 3rd Year</span>
+              </article>
+            </div>
+          </section>
+
+          <section class="impact reveal" id="impact">
+            <div class="section-heading narrow">
+              <p class="section-tag">Impact</p>
+              <h2>Growing through sessions that feel personal, relevant, and measurable</h2>
+            </div>
+            <div class="impact-grid">
+              <article class="impact-card glass-panel">
+                <strong class="count" data-target="500">0</strong>
+                <span>Sessions</span>
+              </article>
+              <article class="impact-card glass-panel">
+                <strong class="count" data-target="100">0</strong>
+                <span>Tutors</span>
+              </article>
+              <article class="impact-card glass-panel">
+                <strong class="count" data-target="20">0</strong>
+                <span>Organizations</span>
+              </article>
+            </div>
+          </section>
+
+          <section class="join-tutor reveal" id="join-tutor">
+            <div class="join-shell glass-panel">
+              <div>
+                <p class="section-tag">Become a tutor</p>
+                <h2>Want to help others learn?</h2>
+                <p>Share your knowledge, guide others, and grow your own confidence while giving back to your campus.</p>
+              </div>
+              <a class="primary-button" href="#contact">Join as Tutor</a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal" id="contact">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="#top">
+            <span class="brand-mark">CL</span>
+            <span class="brand-copy">
+              <strong>Campus Link</strong>
+              <small>Peer learning reimagined</small>
+            </span>
+          </a>
+          <p>A premium student learning network where every connection feels local, helpful, and human.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="#explore">Explore</a>
+          <a href="#find-tutor">Find Tutor</a>
+          <a href="#join-tutor">Join as Tutor</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <a href="mailto:hello@campuslink.io">hello@campuslink.io</a>
+          <a href="tel:+919876543210">+91 98765 43210</a>
+          <a href="https://instagram.com/campuslink" target="_blank" rel="noreferrer">@campuslink</a>
+          <a href="https://linkedin.com/company/campuslink" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

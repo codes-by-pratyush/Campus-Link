@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Link | Tutor Dashboard</title>
+  <meta
+    name="description"
+    content="Campus Link tutor dashboard for managing student requests, schedule, lessons, tasks, earnings, and help."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="../assets/css/tutor.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Tutor navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark">CL</div>
+        <div>
+          <strong>Campus Link</strong>
+          <p>Tutor Dashboard</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Primary navigation">
+        <button class="nav-item is-active" type="button" data-view="requests">
+          <span class="nav-icon">RQ</span>
+          <span>Requests</span>
+        </button>
+        <button class="nav-item" type="button" data-view="schedule">
+          <span class="nav-icon">PS</span>
+          <span>Pending Schedule</span>
+        </button>
+        <button class="nav-item" type="button" data-view="history">
+          <span class="nav-icon">HS</span>
+          <span>History of Taught Lessons</span>
+        </button>
+        <button class="nav-item" type="button" data-view="tasks">
+          <span class="nav-icon">TK</span>
+          <span>Tasks</span>
+        </button>
+        <button class="nav-item" type="button" data-view="settings">
+          <span class="nav-icon">ST</span>
+          <span>Settings</span>
+        </button>
+        <button class="nav-item" type="button" data-view="help">
+          <span class="nav-icon">HP</span>
+          <span>Help</span>
+        </button>
+        <button class="nav-item" type="button" data-view="logout">
+          <span class="nav-icon">LO</span>
+          <span>Logout</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-summary">
+        <p class="sidebar-label">Today</p>
+        <strong>3 requests are waiting for a response</strong>
+        <span>1 session starts in the next two hours.</span>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <label class="search-bar" for="searchInput">
+            <span class="search-icon">S</span>
+            <input id="searchInput" type="search" placeholder="Search students, topics, lessons">
+          </label>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="icon-button" type="button" aria-label="Notifications">
+            <span class="icon-circle">N</span>
+            <span class="notification-dot"></span>
+          </button>
+          <button class="coin-button" id="earningsButton" type="button" aria-controls="earningsPanel" aria-expanded="false">
+            <span class="coin-badge">C</span>
+            <span id="coinBalanceLabel">1250 Coins</span>
+          </button>
+          <button class="profile-button" type="button" aria-label="Profile">
+            TS
+          </button>
+        </div>
+      </header>
+
+      <main class="content-shell">
+        <section class="content-header card">
+          <div>
+            <p class="eyebrow" id="viewEyebrow">Requests</p>
+            <h1 id="viewTitle">Incoming lesson requests</h1>
+            <p id="viewSubtitle">Review new student requests, accept the right sessions, and keep your teaching queue organized.</p>
+          </div>
+          <div class="sync-status">
+            <span class="sync-dot"></span>
+            <span>Live updates enabled</span>
+          </div>
+        </section>
+
+        <section class="content-panel" id="dynamicContent" aria-live="polite"></section>
+      </main>
+    </div>
+  </div>
+
+  <aside class="wallet-panel" id="earningsPanel" aria-hidden="true">
+    <div class="wallet-header">
+      <div>
+        <p class="eyebrow">Earnings</p>
+        <h2>Coins earned</h2>
+      </div>
+      <button class="close-button" id="earningsClose" type="button" aria-label="Close earnings">x</button>
+    </div>
+
+    <div class="wallet-balance card">
+      <span>Total earned</span>
+      <strong id="walletBalanceValue">1250 Coins</strong>
+      <p>Track lesson earnings, recent rewards, and payout-worthy teaching activity from one place.</p>
+    </div>
+
+    <div class="wallet-section">
+      <div class="section-inline-header">
+        <h3>Recent earnings</h3>
+      </div>
+      <div class="wallet-transactions" id="walletTransactions"></div>
+    </div>
+  </aside>
+
+  <div class="page-overlay" id="pageOverlay"></div>
+
+  <script src="../assets/js/tutor.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Link | Student Dashboard</title>
+  <meta
+    name="description"
+    content="Campus Link student dashboard for managing boards, schedules, tutors, messages, tools, and learning progress."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark">CL</div>
+        <div>
+          <strong>Campus Link</strong>
+          <p>Student Dashboard</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Primary navigation">
+        <button class="nav-item is-active" type="button" data-view="boards">
+          <span class="nav-icon">BD</span>
+          <span>Boards</span>
+        </button>
+        <button class="nav-item" type="button" data-view="schedule">
+          <span class="nav-icon">PS</span>
+          <span>Plan Schedule</span>
+        </button>
+        <button class="nav-item" type="button" data-view="messages">
+          <span class="nav-icon">MS</span>
+          <span>Messages</span>
+        </button>
+        <button class="nav-item" type="button" data-view="tutors">
+          <span class="nav-icon">PT</span>
+          <span>Previous Tutors</span>
+        </button>
+        <button class="nav-item" type="button" data-view="tools">
+          <span class="nav-icon">TL</span>
+          <span>Tools</span>
+        </button>
+        <button class="nav-item" type="button" data-view="roadmap">
+          <span class="nav-icon">RM</span>
+          <span>Roadmap</span>
+        </button>
+        <button class="nav-item" type="button" data-view="settings">
+          <span class="nav-icon">ST</span>
+          <span>Settings</span>
+        </button>
+        <button class="nav-item" type="button" data-view="logout">
+          <span class="nav-icon">LO</span>
+          <span>Logout</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-summary">
+        <p class="sidebar-label">This week</p>
+        <strong>4 tutoring sessions scheduled</strong>
+        <span>2 boards need revision before Friday.</span>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <label class="search-bar" for="searchInput">
+            <span class="search-icon">S</span>
+            <input id="searchInput" type="search" placeholder="Search boards, tutors, topics">
+          </label>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="icon-button" type="button" aria-label="Notifications">
+            <span class="icon-circle">N</span>
+            <span class="notification-dot"></span>
+          </button>
+          <button class="coin-button" id="walletButton" type="button" aria-controls="walletPanel" aria-expanded="false">
+            <span class="coin-badge">C</span>
+            <span id="coinBalanceLabel">320 Coins</span>
+          </button>
+          <button class="profile-button" type="button" aria-label="Profile">
+            AR
+          </button>
+        </div>
+      </header>
+
+      <main class="content-shell">
+        <section class="content-header card">
+          <div>
+            <p class="eyebrow" id="viewEyebrow">Boards</p>
+            <h1 id="viewTitle">Learning boards</h1>
+            <p id="viewSubtitle">Track progress, upcoming sessions, and active tutor support across all your subjects.</p>
+          </div>
+          <div class="sync-status">
+            <span class="sync-dot"></span>
+            <span>Synced 2 minutes ago</span>
+          </div>
+        </section>
+
+        <section class="content-panel" id="dynamicContent" aria-live="polite"></section>
+      </main>
+    </div>
+  </div>
+
+  <aside class="wallet-panel" id="walletPanel" aria-hidden="true">
+    <div class="wallet-header">
+      <div>
+        <p class="eyebrow">Wallet</p>
+        <h2>Your coins</h2>
+      </div>
+      <button class="close-button" id="walletClose" type="button" aria-label="Close wallet">x</button>
+    </div>
+
+    <div class="wallet-balance card">
+      <span>Current balance</span>
+      <strong id="walletBalanceValue">320 Coins</strong>
+      <p>Use coins to book peer sessions, unlock quick revision packs, and save priority tutor slots.</p>
+    </div>
+
+    <div class="wallet-section">
+      <div class="section-inline-header">
+        <h3>Recent transactions</h3>
+      </div>
+      <div class="wallet-transactions" id="walletTransactions"></div>
+    </div>
+
+    <div class="wallet-section">
+      <div class="section-inline-header">
+        <h3>Buy coins</h3>
+      </div>
+      <div class="wallet-packages" id="walletPackages"></div>
+    </div>
+  </aside>
+
+  <div class="page-overlay" id="pageOverlay"></div>
+
+  <script src="../assets/js/student.js"></script>
+</body>
+</html>

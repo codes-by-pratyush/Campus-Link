@@ -5,6 +5,12 @@ const appState = {
   walletOpen: false,
   searchQuery: "",
   balance: 320,
+  tutorFilters: {
+    subject: "All Subjects",
+    college: "All Colleges",
+    rating: "All Ratings",
+    combo: "All",
+  },
 };
 
 const viewMeta = {
@@ -25,8 +31,8 @@ const viewMeta = {
   },
   tutors: {
     eyebrow: "Previous Tutors",
-    title: "Your tutor history",
-    subtitle: "Revisit tutors you worked with before, compare ratings, and reconnect when needed.",
+    title: "Tutor selection and history",
+    subtitle: "Filter tutors by subject, college, rating, and combo type, then book a weekly slot instantly.",
   },
   tools: {
     eyebrow: "Tools",
@@ -42,6 +48,11 @@ const viewMeta = {
     eyebrow: "Settings",
     title: "Account settings",
     subtitle: "Manage profile preferences, reminders, and dashboard behavior for your study flow.",
+  },
+  faq: {
+    eyebrow: "Help / FAQ",
+    title: "Help and frequently asked questions",
+    subtitle: "Find quick answers about booking, coins, tutors, and how to use the dashboard efficiently.",
   },
   logout: {
     eyebrow: "Logout",
@@ -202,9 +213,182 @@ const dashboardData = {
     { name: "Mitali Das", message: "Can you send the graph problem you got stuck on?", time: "Yesterday" },
   ],
   tutors: [
-    { name: "Riya Sharma", subject: "Calculus II", rating: "4.9", note: "Strong at step-by-step derivations and exam prep." },
-    { name: "Kunal Singh", subject: "Data Structures", rating: "4.8", note: "Best for coding walkthroughs and debugging logic." },
-    { name: "Sana Joseph", subject: "Organic Chemistry", rating: "4.9", note: "Explains reaction flow using concise memory tricks." },
+    {
+      id: "tutor-riya",
+      name: "Riya Sharma",
+      subject: "Calculus II",
+      rating: 4.9,
+      note: "Strong at step-by-step derivations and exam prep.",
+      college: "IIT Delhi",
+      combo: "Single Subject",
+      bookings: 126,
+      weeklyPrice: 40,
+    },
+    {
+      id: "tutor-kunal",
+      name: "Kunal Singh",
+      subject: "Data Structures",
+      rating: 4.8,
+      note: "Best for coding walkthroughs and debugging logic.",
+      college: "NSUT",
+      combo: "Combo Pack",
+      bookings: 143,
+      weeklyPrice: 55,
+    },
+    {
+      id: "tutor-sana",
+      name: "Sana Joseph",
+      subject: "Organic Chemistry",
+      rating: 4.9,
+      note: "Explains reaction flow using concise memory tricks.",
+      college: "St. Xavier's College",
+      combo: "Combo Pack",
+      bookings: 118,
+      weeklyPrice: 50,
+    },
+    {
+      id: "tutor-mitali",
+      name: "Mitali Das",
+      subject: "Graphs",
+      rating: 4.7,
+      note: "Helpful for graph basics, traversal intuition, and question selection.",
+      college: "VIT Vellore",
+      combo: "Single Subject",
+      bookings: 94,
+      weeklyPrice: 42,
+    },
+    {
+      id: "tutor-karthik",
+      name: "Karthik Rao",
+      subject: "Microeconomics",
+      rating: 4.8,
+      note: "Breaks down case-based economics answers into simple exam-ready structures.",
+      college: "Christ University",
+      combo: "Single Subject",
+      bookings: 101,
+      weeklyPrice: 44,
+    },
+    {
+      id: "tutor-neha",
+      name: "Neha Kapoor",
+      subject: "Named Reactions",
+      rating: 4.6,
+      note: "Useful for rapid revision sheets and memorization-friendly reaction maps.",
+      college: "Delhi University",
+      combo: "Combo Pack",
+      bookings: 88,
+      weeklyPrice: 38,
+    },
+    {
+      id: "tutor-aarav",
+      name: "Aarav Mehta",
+      subject: "Algorithms",
+      rating: 4.9,
+      note: "Excellent for greedy methods, dynamic programming, and contest-style strategy.",
+      college: "IIT Bombay",
+      combo: "Combo Pack",
+      bookings: 156,
+      weeklyPrice: 58,
+    },
+    {
+      id: "tutor-priya",
+      name: "Priya Nair",
+      subject: "DBMS",
+      rating: 4.8,
+      note: "Makes normalization, SQL practice, and transaction concepts easy to follow.",
+      college: "NIT Trichy",
+      combo: "Single Subject",
+      bookings: 131,
+      weeklyPrice: 46,
+    },
+    {
+      id: "tutor-rahul",
+      name: "Rahul Verma",
+      subject: "Operating Systems",
+      rating: 4.8,
+      note: "Strong at process scheduling, synchronization, and memory management sessions.",
+      college: "BITS Pilani",
+      combo: "Combo Pack",
+      bookings: 127,
+      weeklyPrice: 48,
+    },
+    {
+      id: "tutor-ishita",
+      name: "Ishita Gupta",
+      subject: "Computer Networks",
+      rating: 4.7,
+      note: "Great for protocol layers, subnetting, and short revision-based doubt clearing.",
+      college: "DTU",
+      combo: "Single Subject",
+      bookings: 112,
+      weeklyPrice: 43,
+    },
+    {
+      id: "tutor-vivek",
+      name: "Vivek Soni",
+      subject: "Web Development",
+      rating: 4.9,
+      note: "Helps students build frontend and backend confidence through project-led teaching.",
+      college: "IIIT Hyderabad",
+      combo: "Combo Pack",
+      bookings: 149,
+      weeklyPrice: 57,
+    },
+    {
+      id: "tutor-ananya",
+      name: "Ananya Bose",
+      subject: "Machine Learning",
+      rating: 4.8,
+      note: "Breaks down model intuition, evaluation metrics, and assignment workflows cleanly.",
+      college: "IISc Bengaluru",
+      combo: "Combo Pack",
+      bookings: 119,
+      weeklyPrice: 60,
+    },
+    {
+      id: "tutor-rohan",
+      name: "Rohan Kulkarni",
+      subject: "Aptitude",
+      rating: 4.7,
+      note: "Useful for placement prep, timed practice, and shortcut-based problem solving.",
+      college: "PES University",
+      combo: "Single Subject",
+      bookings: 108,
+      weeklyPrice: 36,
+    },
+    {
+      id: "tutor-meera",
+      name: "Meera Thomas",
+      subject: "System Design",
+      rating: 4.8,
+      note: "Supports structured thinking for interview cases, scalability, and architecture basics.",
+      college: "Manipal Institute of Technology",
+      combo: "Combo Pack",
+      bookings: 116,
+      weeklyPrice: 62,
+    },
+    {
+      id: "tutor-harsh",
+      name: "Harsh Choudhary",
+      subject: "Basic Electronics",
+      rating: 4.6,
+      note: "Good for BJT, op-amp fundamentals, and exam-focused circuit explanation.",
+      college: "NIT Warangal",
+      combo: "Single Subject",
+      bookings: 96,
+      weeklyPrice: 39,
+    },
+    {
+      id: "tutor-shruti",
+      name: "Shruti Reddy",
+      subject: "Core Engineering Subjects",
+      rating: 4.7,
+      note: "Covers foundational engineering topics with structured weekly revision support.",
+      college: "Jadavpur University",
+      combo: "Combo Pack",
+      bookings: 104,
+      weeklyPrice: 45,
+    },
   ],
   tools: [
     { name: "Notes", description: "Open compressed session notes and tutor summaries from saved boards.", action: "Open notes" },
@@ -224,14 +408,32 @@ const dashboardData = {
     { title: "Auto-save notes", description: "Save in-session notes automatically after every tutor update.", enabled: true },
   ],
   transactions: [
-    { label: "Peer session with Riya Sharma", amount: "-40 Coins", time: "Today" },
-    { label: "Weekly bonus for revision streak", amount: "+25 Coins", time: "Yesterday" },
-    { label: "Quick revision pack", amount: "-15 Coins", time: "2 days ago" },
+    { date: "Apr 18, 2026", amount: 40, type: "Debit", description: "Peer session booking with Riya Sharma" },
+    { date: "Apr 17, 2026", amount: 25, type: "Credit", description: "Weekly bonus for revision streak" },
+    { date: "Apr 16, 2026", amount: 15, type: "Debit", description: "Quick revision pack purchase" },
   ],
   packages: [
     { coins: 100, price: "Rs 99" },
     { coins: 250, price: "Rs 219" },
     { coins: 500, price: "Rs 399" },
+  ],
+  faq: [
+    {
+      question: "How does weekly booking work?",
+      answer: "Weekly booking reserves a recurring tutor slot for one week so you can stay consistent with the same tutor and subject flow.",
+    },
+    {
+      question: "How are tutors ranked in Top Tutors?",
+      answer: "Top Tutors are shown using a blend of rating quality and recent booking activity so you can spot trusted tutors faster.",
+    },
+    {
+      question: "Can I filter tutors by college and combo format?",
+      answer: "Yes. Use the tutor filters to narrow by subject, college, rating threshold, and whether you want a single-subject tutor or a combo pack.",
+    },
+    {
+      question: "What do wallet transactions show?",
+      answer: "Your wallet records credits and debits with date, amount, and description so you can track bookings and coin purchases clearly.",
+    },
   ],
 };
 
@@ -252,10 +454,70 @@ const walletPackages = document.querySelector("#walletPackages");
 const walletBalanceValue = document.querySelector("#walletBalanceValue");
 const coinBalanceLabel = document.querySelector("#coinBalanceLabel");
 
+window.CampusLinkAuth.requireRole("student", "login.html");
+
 let renderToken = 0;
 
 function findSubject(subjectId) {
   return dashboardData.subjects.find((subject) => subject.id === subjectId);
+}
+
+function findTutor(tutorId) {
+  return dashboardData.tutors.find((tutor) => tutor.id === tutorId);
+}
+
+function getTopTutors(limit = 10) {
+  return [...dashboardData.tutors]
+    .sort((left, right) => {
+      if (right.rating !== left.rating) {
+        return right.rating - left.rating;
+      }
+
+      return right.bookings - left.bookings;
+    })
+    .slice(0, limit);
+}
+
+function getTutorFilterOptions() {
+  return {
+    subjects: ["All Subjects", ...new Set(dashboardData.tutors.map((tutor) => tutor.subject))],
+    colleges: ["All Colleges", ...new Set(dashboardData.tutors.map((tutor) => tutor.college))],
+  };
+}
+
+function getFilteredTutors() {
+  const { subject, college, rating, combo } = appState.tutorFilters;
+
+  return dashboardData.tutors.filter((tutor) => {
+    const matchesSearch = !appState.searchQuery
+      || [tutor.name, tutor.subject, tutor.note, tutor.college, tutor.combo]
+        .join(" ")
+        .toLowerCase()
+        .includes(appState.searchQuery.toLowerCase());
+
+    const matchesSubject = subject === "All Subjects" || tutor.subject === subject;
+    const matchesCollege = college === "All Colleges" || tutor.college === college;
+    const matchesCombo = combo === "All" || tutor.combo === combo;
+    const matchesRating =
+      rating === "All Ratings"
+      || (rating === "4.5+" && tutor.rating >= 4.5)
+      || (rating === "4.8+" && tutor.rating >= 4.8);
+
+    return matchesSearch && matchesSubject && matchesCollege && matchesCombo && matchesRating;
+  });
+}
+
+function formatTransactionAmount(transaction) {
+  const prefix = transaction.type === "Credit" ? "+" : "-";
+  return `${prefix}${transaction.amount} Coins`;
+}
+
+function getTodayLabel() {
+  return new Date().toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+  });
 }
 
 function updateHeaderCopy() {
@@ -291,9 +553,12 @@ function updateWalletUI() {
     .map(
       (transaction) => `
         <article class="wallet-row">
-          <strong>${transaction.label}</strong>
-          <span>${transaction.time}</span>
-          <span>${transaction.amount}</span>
+          <div class="wallet-row-main">
+            <strong>${transaction.description}</strong>
+            <span>${transaction.date}</span>
+          </div>
+          <span class="wallet-type ${transaction.type === "Credit" ? "is-credit" : "is-debit"}">${transaction.type}</span>
+          <strong class="wallet-amount ${transaction.type === "Credit" ? "is-credit" : "is-debit"}">${formatTransactionAmount(transaction)}</strong>
         </article>
       `
     )
@@ -314,6 +579,46 @@ function updateWalletUI() {
       `
     )
     .join("");
+}
+
+function renderTopTutorsSection() {
+  return `
+    <section class="section-block">
+      <div class="section-title-row">
+        <div>
+          <h2>Top Tutors</h2>
+          <p>Top-rated and most-booked tutors available for instant weekly booking.</p>
+        </div>
+      </div>
+      <div class="top-tutors-grid">
+        ${getTopTutors()
+          .map(
+            (tutor) => `
+              <article class="tutor-card top-tutor-card">
+                <div class="tutor-card-header">
+                  <div>
+                    <strong>${tutor.name}</strong>
+                    <span>${tutor.subject}</span>
+                  </div>
+                  <span class="progress-pill">${tutor.rating.toFixed(1)}/5</span>
+                </div>
+                <p>${tutor.note}</p>
+                <div class="tutor-info-list">
+                  <span><strong>College:</strong> ${tutor.college}</span>
+                  <span><strong>Booked:</strong> ${tutor.bookings} times</span>
+                  <span><strong>Booking:</strong> Weekly</span>
+                </div>
+                <div class="tutor-meta">
+                  <span class="tutor-chip">${tutor.combo}</span>
+                  <button class="action-button tutor-book-button" type="button" data-book-tutor="${tutor.id}">Book Now</button>
+                </div>
+              </article>
+            `
+          )
+          .join("")}
+      </div>
+    </section>
+  `;
 }
 
 function filterItems(items, fields) {
@@ -364,6 +669,7 @@ function renderBoardsView() {
   const subjects = filterItems(dashboardData.subjects, ["name", "description", "lastTutor", "notes"]);
 
   return `
+    ${renderTopTutorsSection()}
     ${renderStatsRow()}
     <section class="section-block">
       <div class="section-title-row">
@@ -564,37 +870,111 @@ function renderMessagesView() {
 }
 
 function renderTutorsView() {
-  const tutors = filterItems(dashboardData.tutors, ["name", "subject", "note"]);
+  const tutors = getFilteredTutors();
+  const filterOptions = getTutorFilterOptions();
 
   return `
     <section class="section-block">
       <div class="section-title-row">
         <div>
-          <h2>Tutor history</h2>
-          <p>Reconnect quickly with tutors you rated highly and studied with before.</p>
+          <h2>Tutor filters</h2>
+          <p>Combine filters to find tutors by subject, college, rating, and combo format.</p>
         </div>
       </div>
+      <div class="filter-panel">
+        <label class="filter-field">
+          <span>Subject</span>
+          <select data-tutor-filter="subject">
+            ${filterOptions.subjects
+              .map(
+                (subject) => `
+                  <option value="${subject}" ${appState.tutorFilters.subject === subject ? "selected" : ""}>${subject}</option>
+                `
+              )
+              .join("")}
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>Colleges</span>
+          <select data-tutor-filter="college">
+            ${filterOptions.colleges
+              .map(
+                (college) => `
+                  <option value="${college}" ${appState.tutorFilters.college === college ? "selected" : ""}>${college}</option>
+                `
+              )
+              .join("")}
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>Ratings</span>
+          <select data-tutor-filter="rating">
+            ${["All Ratings", "4.5+", "4.8+"]
+              .map(
+                (rating) => `
+                  <option value="${rating}" ${appState.tutorFilters.rating === rating ? "selected" : ""}>${rating}</option>
+                `
+              )
+              .join("")}
+          </select>
+        </label>
+        <div class="filter-field combo-filter-group">
+          <span>Combo</span>
+          <div class="combo-chip-row">
+            ${["All", "Single Subject", "Combo Pack"]
+              .map(
+                (combo) => `
+                  <button
+                    class="tutor-chip filter-chip ${appState.tutorFilters.combo === combo ? "is-active" : ""}"
+                    type="button"
+                    data-combo-filter="${combo}"
+                  >
+                    ${combo}
+                  </button>
+                `
+              )
+              .join("")}
+          </div>
+        </div>
+      </div>
+      <div class="results-summary">
+        <strong>${tutors.length}</strong>
+        <span>tutor matches based on your selected filters.</span>
+      </div>
       <div class="tutor-grid">
-        ${tutors
-          .map(
-            (tutor) => `
-              <article class="tutor-card">
-                <div class="tutor-card-header">
-                  <div>
-                    <strong>${tutor.name}</strong>
-                    <span>${tutor.subject}</span>
-                  </div>
-                  <span class="progress-pill">${tutor.rating}/5</span>
-                </div>
-                <span>${tutor.note}</span>
-                <div class="tutor-meta">
-                  <span class="tutor-chip">Rebook</span>
-                  <span class="tutor-chip">View notes</span>
-                </div>
+        ${
+          tutors.length
+            ? tutors
+                .map(
+                  (tutor) => `
+                    <article class="tutor-card">
+                      <div class="tutor-card-header">
+                        <div>
+                          <strong>${tutor.name}</strong>
+                          <span>${tutor.subject}</span>
+                        </div>
+                        <span class="progress-pill">${tutor.rating.toFixed(1)}/5</span>
+                      </div>
+                      <span>${tutor.note}</span>
+                      <div class="tutor-info-list">
+                        <span><strong>College:</strong> ${tutor.college}</span>
+                        <span><strong>Combo:</strong> ${tutor.combo}</span>
+                        <span><strong>Booking:</strong> Weekly</span>
+                      </div>
+                      <div class="tutor-meta">
+                        <span class="tutor-chip">${tutor.bookings} bookings</span>
+                        <button class="action-button tutor-book-button" type="button" data-book-tutor="${tutor.id}">Book Now</button>
+                      </div>
+                    </article>
+                  `
+                )
+                .join("")
+            : `
+              <article class="empty-state">
+                <p>No tutors matched these filters. Try a wider subject, college, or rating range.</p>
               </article>
             `
-          )
-          .join("")}
+        }
       </div>
     </section>
   `;
@@ -691,6 +1071,31 @@ function renderSettingsView() {
   `;
 }
 
+function renderFaqView() {
+  return `
+    <section class="section-block">
+      <div class="section-title-row">
+        <div>
+          <h2>Help / FAQ</h2>
+          <p>Quick answers for bookings, wallet activity, filtering, and tutor discovery.</p>
+        </div>
+      </div>
+      <div class="faq-grid">
+        ${dashboardData.faq
+          .map(
+            (item) => `
+              <article class="faq-card">
+                <strong>${item.question}</strong>
+                <p>${item.answer}</p>
+              </article>
+            `
+          )
+          .join("")}
+      </div>
+    </section>
+  `;
+}
+
 function renderLogoutView() {
   return `
     <section class="logout-card">
@@ -740,6 +1145,8 @@ function renderCurrentView() {
       return renderRoadmapView();
     case "settings":
       return renderSettingsView();
+    case "faq":
+      return renderFaqView();
     case "logout":
       return renderLogoutView();
     default:
@@ -789,6 +1196,42 @@ function handleSearch() {
   });
 }
 
+function bookTutorWeekly(tutorId) {
+  const tutor = findTutor(tutorId);
+  if (!tutor) {
+    return;
+  }
+
+  if (appState.balance < tutor.weeklyPrice) {
+    alert(`You need ${tutor.weeklyPrice - appState.balance} more coins to book ${tutor.name}'s weekly session.`);
+    return;
+  }
+
+  appState.balance -= tutor.weeklyPrice;
+  tutor.bookings += 1;
+
+  dashboardData.transactions.unshift({
+    date: getTodayLabel(),
+    amount: tutor.weeklyPrice,
+    type: "Debit",
+    description: `Weekly booking with ${tutor.name}`,
+  });
+
+  dashboardData.schedule.unshift({
+    subject: tutor.subject,
+    time: "Weekly session booked",
+    tutor: tutor.name,
+    mode: "Weekly tutoring plan",
+  });
+
+  updateWalletUI();
+  toggleWallet(true);
+  switchView(appState.currentView, {
+    subjectId: appState.selectedSubjectId,
+    withLoading: false,
+  });
+}
+
 navItems.forEach((item) => {
   item.addEventListener("click", () => {
     switchView(item.dataset.view);
@@ -817,6 +1260,19 @@ window.addEventListener("keydown", (event) => {
 searchInput.addEventListener("input", handleSearch);
 
 dynamicContent.addEventListener("click", (event) => {
+  const comboFilterButton = event.target.closest("[data-combo-filter]");
+  if (comboFilterButton) {
+    appState.tutorFilters.combo = comboFilterButton.dataset.comboFilter;
+    switchView("tutors", { withLoading: false });
+    return;
+  }
+
+  const bookTutorButton = event.target.closest("[data-book-tutor]");
+  if (bookTutorButton) {
+    bookTutorWeekly(bookTutorButton.dataset.bookTutor);
+    return;
+  }
+
   const subjectButton = event.target.closest("[data-subject-open]");
   if (subjectButton) {
     switchView("boards", { subjectId: subjectButton.dataset.subjectOpen });
@@ -850,8 +1306,19 @@ dynamicContent.addEventListener("click", (event) => {
 
   const logoutButton = event.target.closest("[data-logout]");
   if (logoutButton) {
-    window.location.href = "../index.html";
+    window.CampusLinkAuth.logout();
+    window.location.href = "login.html?role=student";
   }
+});
+
+dynamicContent.addEventListener("change", (event) => {
+  const filterSelect = event.target.closest("[data-tutor-filter]");
+  if (!filterSelect) {
+    return;
+  }
+
+  appState.tutorFilters[filterSelect.dataset.tutorFilter] = filterSelect.value;
+  switchView("tutors", { withLoading: false });
 });
 
 walletPanel.addEventListener("click", (event) => {
@@ -863,9 +1330,10 @@ walletPanel.addEventListener("click", (event) => {
   const coins = Number(buyButton.dataset.buyCoins || 0);
   appState.balance += coins;
   dashboardData.transactions.unshift({
-    label: `Purchased ${coins} coins`,
-    amount: `+${coins} Coins`,
-    time: "Just now",
+    date: getTodayLabel(),
+    amount: coins,
+    type: "Credit",
+    description: `Purchased ${coins} coins`,
   });
   updateWalletUI();
   switchView(appState.currentView, {

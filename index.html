@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Campus Link | Learn Better from Peers</title>
+  <title>Campus Link | Find the Right Tutor</title>
   <meta
     name="description"
-    content="Campus Link is a peer-to-peer learning platform where students learn from students through relatable tutoring, guided sessions, and trusted campus communities."
+    content="Campus Link helps students connect with verified tutors across subjects, discover learning resources, and improve academic performance with confidence."
   >
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,11 +27,18 @@
         <span class="brand-mark">CL</span>
         <span class="brand-copy">
           <strong>Campus Link</strong>
-          <small>Peer learning reimagined</small>
+          <small>Student tutor platform</small>
         </span>
       </a>
 
-      <nav class="header-actions" aria-label="Primary actions">
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a class="nav-link is-current" href="#top">Home</a>
+        <a class="nav-link" href="#explore">Explore</a>
+        <a class="nav-link" href="#find-tutor">Find Tutor</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
         <a class="login-link" href="pages/login.html">Login</a>
         <button
           class="menu-toggle"
@@ -44,13 +51,13 @@
           <span></span>
           <span></span>
         </button>
-      </nav>
+      </div>
     </header>
 
     <div class="menu-backdrop" id="menuBackdrop"></div>
     <aside class="side-menu" id="sideMenu" aria-hidden="true">
       <div class="side-menu-header">
-        <p>Navigate</p>
+        <p>Menu</p>
         <button class="menu-close" id="menuClose" type="button" aria-label="Close menu">&times;</button>
       </div>
       <nav class="side-menu-links" aria-label="Mobile navigation">
@@ -58,10 +65,10 @@
         <a href="#explore">Explore</a>
         <a href="#find-tutor">Find Tutor</a>
         <a href="#contact">Contact</a>
+        <a href="pages/login.html">Login</a>
       </nav>
       <div class="side-menu-cta">
-        <p>Join a student-first learning network built to feel personal, fast, and trustworthy.</p>
-        <a class="ghost-button" href="pages/login.html">Login</a>
+        <p>Verified peer tutors, focused academic support, and a cleaner way to discover help on campus.</p>
       </div>
     </aside>
 
@@ -96,11 +103,10 @@
         </div>
 
         <div class="hero-content">
-          <div class="eyebrow reveal">Smarter peer-to-peer tutoring</div>
-          <h1 class="hero-title reveal">Learn Better from Peers</h1>
+          <div class="eyebrow reveal">Verified academic guidance</div>
+          <h1 class="hero-title reveal">Find the Right Tutor. Solve Real Problems.</h1>
           <p class="hero-text reveal">
-            Students teaching students in a smarter, relatable way with guided help, trusted tutors,
-            and real campus communities behind every session.
+            Connect with verified tutors across subjects and improve your academic performance.
           </p>
           <div class="hero-actions reveal">
             <a class="primary-button" href="#find-tutor">Find Tutor</a>
@@ -109,11 +115,31 @@
           <div class="hero-panels reveal">
             <div class="floating-chip glass-panel">
               <span>500+</span>
-              <small>Sessions completed in peer-led study rooms</small>
+              <small>Sessions completed across high-demand campus subjects</small>
             </div>
             <div class="floating-chip glass-panel">
-              <span>Campus verified</span>
-              <small>Trusted tutors from clubs, societies, and student communities</small>
+              <span>Verified tutors</span>
+              <small>Profiles reviewed through campus communities and peer credibility signals</small>
+            </div>
+          </div>
+          <div class="hero-spotlight glass-panel reveal">
+            <div class="spotlight-header">
+              <p class="spotlight-label">Today’s focus</p>
+              <span class="spotlight-status">Live matches</span>
+            </div>
+            <div class="spotlight-card">
+              <strong>DSA Crash Help</strong>
+              <p>Linked Lists, Trees, and interview-style walkthroughs from senior peers.</p>
+            </div>
+            <div class="spotlight-list">
+              <div>
+                <span>Response time</span>
+                <strong>Under 15 min</strong>
+              </div>
+              <div>
+                <span>Top category</span>
+                <strong>Maths + DSA</strong>
+              </div>
             </div>
           </div>
         </div>
@@ -141,23 +167,38 @@
         <div class="explore reveal">
           <div class="section-heading">
             <p class="section-tag">Explore Platform</p>
-            <h2>Built to make student learning feel immediate, social, and credible</h2>
+            <h2>Move from understanding the need to seeing how Campus Link connects the full flow</h2>
           </div>
           <div class="explore-grid">
             <a class="feature-card glass-panel tilt-card" href="pages/problem.html">
+              <div class="feature-topline">
+                <span class="feature-kicker">Why it matters</span>
+                <span class="feature-arrow" aria-hidden="true">&#8599;</span>
+              </div>
               <div class="feature-icon">!</div>
               <h3>Problem</h3>
-              <p>Traditional tutoring often feels expensive, slow, and disconnected from how students actually learn.</p>
+              <p>Understand the gap students face when opportunities, skills, and collaboration live in disconnected places.</p>
+              <span class="card-cta">Read Problem</span>
             </a>
             <a class="feature-card glass-panel tilt-card" href="pages/solution.html">
+              <div class="feature-topline">
+                <span class="feature-kicker">How it helps</span>
+                <span class="feature-arrow" aria-hidden="true">&#8599;</span>
+              </div>
               <div class="feature-icon">+</div>
               <h3>Solution</h3>
-              <p>Campus Link pairs learners with peers who explain concepts in a relatable, confidence-building way.</p>
+              <p>See how the platform brings students, trust, and academic opportunities into one structured experience.</p>
+              <span class="card-cta">View Solution</span>
             </a>
             <a class="feature-card glass-panel tilt-card" href="pages/working.html">
+              <div class="feature-topline">
+                <span class="feature-kicker">Product flow</span>
+                <span class="feature-arrow" aria-hidden="true">&#8599;</span>
+              </div>
               <div class="feature-icon">~</div>
               <h3>Working</h3>
-              <p>Search by subject and topic, review trusted tutor profiles, then book or request guided help instantly.</p>
+              <p>Explore the product journey from subject selection and tutor discovery to guided academic support.</p>
+              <span class="card-cta">See Working</span>
             </a>
           </div>
         </div>
@@ -186,40 +227,110 @@
           <section class="find-tutor reveal" id="find-tutor">
             <div class="section-heading narrow">
               <p class="section-tag">Find Tutor</p>
-              <h2>Start with the subject you need help with right now</h2>
+              <h2>Choose a category, narrow the topic, and connect with tutors who fit your learning style</h2>
             </div>
 
-            <div class="search-shell glass-panel">
-              <label class="input-group">
-                <span>Subject</span>
-                <input id="subjectInput" type="text" placeholder="e.g. Calculus, DSA, Organic Chemistry">
-              </label>
-              <label class="input-group">
-                <span>Topic</span>
-                <input id="topicInput" type="text" placeholder="e.g. Limits, Trees, Reaction mechanisms">
-              </label>
-              <button class="primary-button search-button" id="findTutorButton" type="button">Find Tutor</button>
-            </div>
+            <div class="finder-shell glass-panel">
+              <div class="finder-step-grid">
+                <article class="finder-step">
+                  <div class="step-label">
+                    <span class="step-index">1</span>
+                    <div>
+                      <strong>Select a category</strong>
+                      <p>Start with the subject area you want help with.</p>
+                    </div>
+                  </div>
+                  <div class="chip-grid" id="categoryOptions" aria-label="Tutor categories"></div>
+                </article>
 
-            <div class="login-prompt glass-panel" id="loginPrompt" role="status" aria-live="polite">
-              <strong>Please login to continue</strong>
-              <p>We'll save your search and show the best student tutors for your topic.</p>
-              <a class="ghost-button" href="pages/login.html">Go to Login</a>
+                <article class="finder-step" id="subtopicStep">
+                  <div class="step-label">
+                    <span class="step-index">2</span>
+                    <div>
+                      <strong>Pick a subtopic</strong>
+                      <p>Refine the selection to see the most relevant tutors.</p>
+                    </div>
+                  </div>
+                  <div class="chip-grid" id="subtopicOptions" aria-label="Tutor subtopics"></div>
+                </article>
+              </div>
+
+              <div class="finder-toolbar">
+                <label class="input-group search-control">
+                  <span>Search tutor or topic</span>
+                  <input
+                    id="tutorSearch"
+                    type="search"
+                    placeholder="Search by tutor name, topic, or subject"
+                  >
+                </label>
+                <label class="input-group select-control">
+                  <span>Session mode</span>
+                  <select id="modeFilter">
+                    <option value="All">All modes</option>
+                    <option value="1:1">1:1</option>
+                    <option value="Group">Group</option>
+                    <option value="Exam Prep">Exam Prep</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="finder-summary" id="finderSummary">
+                Select a category to explore available subtopics and tutor matches.
+              </div>
+
+              <div class="tutor-grid" id="tutorGrid" aria-live="polite"></div>
+
+              <div class="login-prompt glass-panel" id="loginPrompt" role="status" aria-live="polite">
+                <strong>Login to request a tutor session</strong>
+                <p>Choose a tutor and continue to login so Campus Link can save your match and preferred topic.</p>
+                <a class="primary-button" href="pages/login.html">Go to Login</a>
+              </div>
             </div>
           </section>
 
           <section class="organizations reveal" id="organizations">
             <div class="section-heading narrow">
-              <p class="section-tag">Connected Organizations</p>
-              <h2>Trusted by student communities, college cells, and campus clubs</h2>
+              <p class="section-tag">Connected Organisations</p>
+              <h2>Trusted by communities that help students learn, build, and collaborate on campus</h2>
             </div>
-            <div class="org-row glass-strip">
-              <span><strong>ISC</strong> IIT Study Circle</span>
-              <span><strong>CSC</strong> CodeSprint Club</span>
-              <span><strong>CCG</strong> Campus Creators Guild</span>
-              <span><strong>NGM</strong> NextGen Mentors</span>
-              <span><strong>WIT</strong> Women in Tech Chapter</span>
-              <span><strong>CLF</strong> Commerce Leaders Forum</span>
+            <div class="org-grid">
+              <article class="org-card glass-panel tilt-card">
+                <div class="org-logo">ISC</div>
+                <h3>IIT Study Circle</h3>
+                <p class="org-summary">Peer-led revision sessions and doubt support.</p>
+                <p class="org-detail">Supports late-semester revision rooms, peer mentoring, and guided problem-solving across core branches.</p>
+              </article>
+              <article class="org-card glass-panel tilt-card">
+                <div class="org-logo">CSC</div>
+                <h3>CodeSprint Club</h3>
+                <p class="org-summary">Coding practice and interview preparation.</p>
+                <p class="org-detail">Connects students with mentors for DSA practice, contest prep, and collaborative debugging sessions.</p>
+              </article>
+              <article class="org-card glass-panel tilt-card">
+                <div class="org-logo">CCG</div>
+                <h3>Campus Creators Guild</h3>
+                <p class="org-summary">Design, media, and communication communities.</p>
+                <p class="org-detail">Creates peer support networks for presentation skills, project showcases, and interdisciplinary teamwork.</p>
+              </article>
+              <article class="org-card glass-panel tilt-card">
+                <div class="org-logo">NGM</div>
+                <h3>NextGen Mentors</h3>
+                <p class="org-summary">Mentorship network for first and second year students.</p>
+                <p class="org-detail">Helps students navigate coursework, build study systems, and discover the right peer support early.</p>
+              </article>
+              <article class="org-card glass-panel tilt-card">
+                <div class="org-logo">WIT</div>
+                <h3>Women in Tech Chapter</h3>
+                <p class="org-summary">Technical mentorship and confidence-building spaces.</p>
+                <p class="org-detail">Runs structured mentoring circles and subject-specific sessions for students entering technical fields.</p>
+              </article>
+              <article class="org-card glass-panel tilt-card">
+                <div class="org-logo">CLF</div>
+                <h3>Commerce Leaders Forum</h3>
+                <p class="org-summary">Academic and career preparation for commerce students.</p>
+                <p class="org-detail">Hosts study cohorts, exam prep workshops, and peer-led doubt rooms for finance and analytics topics.</p>
+              </article>
             </div>
           </section>
 
@@ -274,11 +385,18 @@
           <section class="join-tutor reveal" id="join-tutor">
             <div class="join-shell glass-panel">
               <div>
-                <p class="section-tag">Become a tutor</p>
-                <h2>Want to help others learn?</h2>
-                <p>Share your knowledge, guide others, and grow your own confidence while giving back to your campus.</p>
+                <p class="section-tag">Become a Tutor</p>
+                <h2>Join as a Tutor and Start Teaching</h2>
+                <p>Share your expertise, help students move faster, and build your own teaching confidence within a trusted campus network.</p>
               </div>
-              <a class="primary-button" href="#contact">Join as Tutor</a>
+              <a
+                class="primary-button"
+                href="https://docs.google.com/forms/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Apply Now
+              </a>
             </div>
           </section>
         </div>
@@ -292,23 +410,29 @@
             <span class="brand-mark">CL</span>
             <span class="brand-copy">
               <strong>Campus Link</strong>
-              <small>Peer learning reimagined</small>
+              <small>Find the right tutor faster</small>
             </span>
           </a>
-          <p>A premium student learning network where every connection feels local, helpful, and human.</p>
+          <p>A student-first platform for academic support, peer trust, and better learning outcomes.</p>
         </div>
         <div>
           <h3>Quick Links</h3>
+          <a href="#top">Home</a>
           <a href="#explore">Explore</a>
           <a href="#find-tutor">Find Tutor</a>
-          <a href="#join-tutor">Join as Tutor</a>
+          <a href="#join-tutor">Become a Tutor</a>
         </div>
         <div>
           <h3>Contact</h3>
           <a href="mailto:hello@campuslink.io">hello@campuslink.io</a>
           <a href="tel:+919876543210">+91 98765 43210</a>
-          <a href="https://instagram.com/campuslink" target="_blank" rel="noreferrer">@campuslink</a>
+          <a href="https://instagram.com/campuslink" target="_blank" rel="noreferrer">Instagram</a>
           <a href="https://linkedin.com/company/campuslink" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+        <div>
+          <h3>Legal</h3>
+          <a href="pages/privacy.html">Privacy Policy</a>
+          <span class="footer-note">Copyright &copy; 2026 Campus Link</span>
         </div>
       </div>
     </footer>

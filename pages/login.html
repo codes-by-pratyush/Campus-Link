@@ -14,18 +14,44 @@
 </head>
 <body>
   <main class="login-page">
-    <section class="login-card">
+    <section class="login-card" id="loginSelectionCard">
       <a class="back-link" href="../index.html">Back to homepage</a>
       <div class="login-copy">
         <span class="eyebrow">Campus Link</span>
-        <h1>Student login</h1>
-        <p>Sign in to access your boards, schedule, tutor messages, and learning dashboard.</p>
+        <h1>Login to your profile</h1>
+        <p class="login-subtitle">Students and tutors can sign in here.</p>
+        <p>Use your student or tutor credentials to access schedules, messages, and dashboard tools.</p>
+      </div>
+
+      <div class="role-selector" aria-label="Login portal selection">
+        <button class="role-option" type="button" data-role-option="student">
+          <strong>Login as Student</strong>
+          <span>Access boards, tutors, messages, and wallet activity.</span>
+        </button>
+        <button class="role-option" type="button" data-role-option="tutor">
+          <strong>Login as Tutor</strong>
+          <span>Manage requests, schedules, teaching history, and earnings.</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div class="login-modal-backdrop" id="loginModalBackdrop" hidden></div>
+  <div class="login-modal-shell" id="loginModalShell" hidden>
+    <section class="login-modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close login modal">&times;</button>
+      <div class="login-copy modal-copy">
+        <span class="eyebrow">Campus Link</span>
+        <h2 id="modalTitle">Login to your profile</h2>
+        <p class="portal-label" id="portalLabel"></p>
+        <p class="form-message" id="formMessage" role="alert" aria-live="polite"></p>
       </div>
 
       <form class="login-form" id="loginForm">
+        <input id="selectedRole" type="hidden" value="">
         <label>
-          <span>Username</span>
-          <input id="username" type="text" placeholder="Enter username" autocomplete="username">
+          <span>Username / Email</span>
+          <input id="username" type="text" placeholder="Enter username or email" autocomplete="username">
         </label>
         <label>
           <span>Password</span>
@@ -37,8 +63,9 @@
       <p class="helper-text">Student: `test123` / `test1234` | Tutor: `tutor123` / `test1234`</p>
       <p class="create-text">Create Account coming soon</p>
     </section>
-  </main>
+  </div>
 
+  <script src="../assets/js/auth.js"></script>
   <script src="../assets/js/login.js"></script>
 </body>
 </html>

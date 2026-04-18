@@ -153,6 +153,8 @@ const walletTransactions = document.querySelector("#walletTransactions");
 const walletBalanceValue = document.querySelector("#walletBalanceValue");
 const coinBalanceLabel = document.querySelector("#coinBalanceLabel");
 
+window.CampusLinkAuth.requireRole("tutor", "login.html");
+
 let renderToken = 0;
 
 function updateHeaderCopy() {
@@ -598,7 +600,8 @@ dynamicContent.addEventListener("click", (event) => {
 
   const logoutButton = event.target.closest("[data-logout]");
   if (logoutButton) {
-    window.location.href = "../index.html";
+    window.CampusLinkAuth.logout();
+    window.location.href = "login.html?role=tutor";
   }
 });
 

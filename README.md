@@ -108,7 +108,11 @@ Students do not need more resources; they need the right guidance.
 
 ## Author
 
-- Pratyush Ranjan
+- Pratyush 
 - GitHub: https://github.com/pratyush-ranjan-codes  
 # Campus-Link
 # Campus-Link
+
+### Contribution
+
+Contributed by cyberdutta
